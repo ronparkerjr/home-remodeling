@@ -1,0 +1,1 @@
+import{l as e,x as t}from"./services-De_P_nfr.js";var n=t();function r({children:t}){let r=t.split(e.phone);return(0,n.jsx)(n.Fragment,{children:r.map((t,r)=>(0,n.jsxs)(`span`,{children:[r>0&&(0,n.jsx)(`a`,{href:e.phoneHref,className:`underline`,children:e.phone}),t]},r))})}export{r as t};
